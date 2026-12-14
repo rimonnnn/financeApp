@@ -1,23 +1,27 @@
 # 💰 Finance App
 
 A modern and responsive **Finance UI Application** built with **Flutter**.  
-The app simulates a personal finance management experience with onboarding screens, authentication flow, home dashboard, statistics, cards, and profile screens.
+The app simulates a personal finance management experience with a splash screen, onboarding screens, authentication flow, home dashboard, statistics, cards, and profile screens.
 
 ---
 
 ## 📱 App Preview
 
-| Onboarding | Login | Register |
-|-----------|-------|----------|
-| <img src="screenshotes/onboarding.png" width="250"> | <img src="screenshotes/login.png" width="250"> | <img src="screenshotes/register.png" width="250"> |
+| Splash | Onboarding | Login |
+|--------|-----------|-------|
+| <img src="screenshotes/splash_animation.gif" width="250"> | <img src="screenshotes/onboarding.png" width="250"> | <img src="screenshotes/login.png" width="250"> |
 
-| Home | Statistics | Cards |
-|------|------------|-------|
-| <img src="screenshotes/home.png" width="250"> | <img src="screenshotes/statestics.png" width="250"> | <img src="screenshotes/cards.png" width="250"> |
+| Register | Home | Statistics |
+|----------|------|------------|
+| <img src="screenshotes/register.png" width="250"> | <img src="screenshotes/home.png" width="250"> | <img src="screenshotes/statestics.png" width="250"> |
 
-| Profile | OTP | Forget Password |
-|---------|-----|-----------------|
-| <img src="screenshotes/profile.png" width="250"> | <img src="screenshotes/otp.png" width="250"> | <img src="screenshotes/forget_password.png" width="250"> |
+| Cards | Profile | OTP |
+|-------|---------|-----|
+| <img src="screenshotes/cards.png" width="250"> | <img src="screenshotes/profile.png" width="250"> | <img src="screenshotes/otp.png" width="250"> |
+
+| Forget Password |
+|-----------------|
+| <img src="screenshotes/forget_password.png" width="250"> |
 
 ---
 
@@ -39,6 +43,14 @@ The project focuses on:
 ---
 
 ## 🚀 Features
+
+### 🌟 Splash Screen
+
+- Animated splash screen shown on app launch
+- Pulsing logo animation
+- Typing effect for the app name
+- Branded with the app's primary color
+- Smooth automatic navigation to the onboarding screen
 
 ### 🧭 Onboarding
 
@@ -126,6 +138,9 @@ lib/
 │       └── reusable shared widgets
 │
 └── features/
+    ├── splash/
+    │   └── splash_screen.dart
+    │
     ├── auth/
     │   ├── auth_provider/
     │   │   └── authentication provider logic
@@ -188,6 +203,10 @@ The app uses **Provider** for managing UI-related state, especially inside the a
 ---
 
 ## 📲 Screens
+
+### Splash
+
+Opens the app with an animated logo and a typing effect for the app name, then navigates automatically to the onboarding screen.
 
 ### Onboarding
 
@@ -268,7 +287,7 @@ flutter run
 - Add local storage
 - Improve state management structure
 - Add dark mode
-- Add animations and micro-interactions
+- Add more animations and micro-interactions
 - Add unit and widget tests
 
 ---
