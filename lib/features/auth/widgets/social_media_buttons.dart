@@ -2,7 +2,6 @@ import 'package:finance_ui/core/styling/app_assets.dart';
 import 'package:finance_ui/core/widgets/spacing_widgets.dart';
 import 'package:finance_ui/features/auth/widgets/custom_icon.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class SocialMediaButtons extends StatelessWidget {
   const SocialMediaButtons({super.key});
