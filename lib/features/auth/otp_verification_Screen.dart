@@ -1,14 +1,9 @@
 import 'package:finance_ui/core/routing/app_routes.dart';
 import 'package:finance_ui/core/styling/app_colors.dart';
 import 'package:finance_ui/core/styling/app_styles.dart';
-import 'package:finance_ui/core/styling/app_validator.dart';
-import 'package:finance_ui/core/widgets/primary_button_widget.dart';
-import 'package:finance_ui/core/widgets/primary_text_field.dart';
-import 'package:finance_ui/core/widgets/spacing_widgets.dart';
-import 'package:finance_ui/features/auth/forget_password_screen.dart';
 import 'package:finance_ui/core/widgets/button_back_widget.dart';
-import 'package:finance_ui/features/auth/widgets/or_login_with_widget.dart';
-import 'package:finance_ui/features/auth/widgets/social_media_buttons.dart';
+import 'package:finance_ui/core/widgets/primary_button_widget.dart';
+import 'package:finance_ui/core/widgets/spacing_widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:go_router/go_router.dart';
@@ -25,12 +20,6 @@ class _OtpVerificationScreenState extends State<OtpVerificationScreen> {
   final formKey = GlobalKey<FormState>();
   TextEditingController pinCodeController = TextEditingController();
 
-  @override
-  // void initState() {
-  //   super.initState();
-  //   emailController = TextEditingController();
-  //   passwordController = TextEditingController();
-  // }
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -90,7 +79,9 @@ class _OtpVerificationScreenState extends State<OtpVerificationScreen> {
                   HeightSpace(32),
                   PrimaryButtonWidget(
                     onPress: () {
-                      GoRouter.of(context).pushNamed(AppRoutes.createPasswordScreen);
+                      GoRouter.of(
+                        context,
+                      ).pushNamed(AppRoutes.createPasswordScreen);
                     },
                     buttonText: "Verify",
                   ),
