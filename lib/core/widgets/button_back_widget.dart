@@ -1,3 +1,4 @@
+import 'package:finance_ui/core/extensions/theme_extension.dart';
 import 'package:finance_ui/core/styling/app_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -8,25 +9,36 @@ class ButtonBackWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final radius = BorderRadius.circular(16.r);
+
     return Align(
-                alignment: Alignment.centerLeft,
-                child: Container(
-                  width: 41.w,
-                  height: 41.h,
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(16.r),
-                    border: Border.all(color: Color(0xffE8ECF4)),
-                  ),
-                  child: InkWell(
-                    onTap: () {
-                      GoRouter.of(context).pop();
-                    },
-                    child: Icon(
-                      Icons.arrow_back_ios,
-                      color: AppColors.primaryColor,
-                    ),
-                  ),
-                ),
-              );
+      alignment: Alignment.centerLeft,
+      child: Material(
+        color: Colors.transparent,
+        borderRadius: radius,
+        child: InkWell(
+          borderRadius: radius,
+          onTap: () => GoRouter.of(context).pop(),
+          child: Container(
+            width: 41.w,
+            height: 41.w,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              borderRadius: radius,
+              border: Border.all(
+                color: context.isDark
+                    ? AppColors.darkBorder
+                    : const Color(0xffE8ECF4),
+              ),
+            ),
+            child: Icon(
+              Icons.arrow_back_ios_new_rounded,
+              size: 18.w,
+              color: AppColors.primaryColor,
+            ),
+          ),
+        ),
+      ),
+    );
   }
 }

@@ -26,7 +26,7 @@ class ItemsHomeScreen extends StatelessWidget {
           descrebtion: 'Lorem ipsum',
         ),
         CustomHomeItem(
-          iconData: Icons.send,
+          iconData: Icons.request_page_outlined,
           title: 'Request',
           descrebtion: 'Lorem ipsum',
         ),

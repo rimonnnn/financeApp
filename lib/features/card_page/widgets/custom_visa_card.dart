@@ -29,6 +29,13 @@ class CustomVisaCard extends StatelessWidget {
           decoration: BoxDecoration(
             color: boxColor,
             borderRadius: BorderRadius.all(Radius.circular(16.r)),
+            boxShadow: [
+              BoxShadow(
+                color: boxColor.withValues(alpha: 0.30),
+                blurRadius: 20.r,
+                offset: Offset(0, 8.h),
+              ),
+            ],
           ),
         ),
         Positioned(
@@ -83,11 +90,9 @@ class CustomVisaCard extends StatelessWidget {
         Positioned(
           bottom: 26.sp,
           right: 45.sp,
-          child: Container(
-            child: Text(
-              date ?? "UnKnown",
-              style: AppStyles.white15W500.copyWith(fontSize: 12.sp),
-            ),
+          child: Text(
+            date ?? "UnKnown",
+            style: AppStyles.white15W500.copyWith(fontSize: 12.sp),
           ),
         ),
       ],

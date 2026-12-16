@@ -28,6 +28,8 @@ class PrimaryButtonWidget extends StatelessWidget {
     return ElevatedButton(
       style: ElevatedButton.styleFrom(
         backgroundColor: buttonColor ?? AppColors.primaryColor,
+        elevation: 0,
+        shadowColor: Colors.transparent,
         fixedSize: Size(width ?? 331.sp, height ?? 57.sp),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(borderRadius ?? 8.r),

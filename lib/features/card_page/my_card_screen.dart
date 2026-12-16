@@ -11,11 +11,9 @@ class MyCardScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
-        child: Padding(
+        child: SingleChildScrollView(
           padding: const EdgeInsets.all(24),
-
           child: Column(
-            mainAxisAlignment: MainAxisAlignment.start,
             children: [
               HeightSpace(16),
               TopCardPage(),

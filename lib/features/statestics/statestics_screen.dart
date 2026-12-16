@@ -10,27 +10,31 @@ class StatesticsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SafeArea(
-      child: Padding(
+      child: SingleChildScrollView(
         padding: const EdgeInsets.all(24),
         child: Column(
           children: [
             HeightSpace(16),
-            TopCardPage(),
+            TopCardPage(title: "Statistics"),
             HeightSpace(24),
             ChartWidget(),
-            HeightSpace(16),
+            HeightSpace(24),
             Row(
               children: [
-                CustomItems(
-                  iconData: Icons.cloud_download,
-                  title: '12000 EG',
-                  subTitle: 'Income',
+                Expanded(
+                  child: CustomItems(
+                    iconData: Icons.cloud_download,
+                    title: '12000 EG',
+                    subTitle: 'Income',
+                  ),
                 ),
                 WidthSpace(15),
-                CustomItems(
-                  iconData: Icons.cloud_upload,
-                  title: '35000 EG',
-                  subTitle: 'Outcome',
+                Expanded(
+                  child: CustomItems(
+                    iconData: Icons.cloud_upload,
+                    title: '35000 EG',
+                    subTitle: 'Outcome',
+                  ),
                 ),
               ],
             ),

@@ -3,7 +3,7 @@ import 'package:finance_ui/core/styling/app_colors.dart';
 import 'package:finance_ui/features/add_screen.dart';
 import 'package:finance_ui/features/card_page/my_card_screen.dart';
 import 'package:finance_ui/features/home_page/home_page_screen.dart';
-import 'package:finance_ui/features/profile_page/profile_page.dart';
+import 'package:finance_ui/features/settings/settings_page.dart';
 import 'package:finance_ui/features/statestics/statestics_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -24,7 +24,7 @@ class _MainScreenState extends State<MainScreen> {
     StatesticsScreen(),
     AddScreen(),
     MyCardScreen(),
-    ProfilePage(),
+    SettingsPage(), // كانت ProfilePage()
   ];
   @override
   Widget build(BuildContext context) {
@@ -79,11 +79,11 @@ class _MainScreenState extends State<MainScreen> {
             label: "My Card",
           ),
           BottomNavigationBarItem(
-            icon: SvgPicture.asset(
-              AppAssets.profileIcon,
+            icon: Icon(
+              Icons.settings_outlined,
               color: currentIndex == 4 ? AppColors.primaryColor : Colors.grey,
             ),
-            label: "Profile",
+            label: "Settings",
           ),
         ],
       ),

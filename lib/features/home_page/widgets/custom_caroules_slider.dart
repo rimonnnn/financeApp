@@ -1,5 +1,6 @@
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:dots_indicator/dots_indicator.dart';
+import 'package:finance_ui/core/extensions/theme_extension.dart';
 import 'package:finance_ui/core/styling/app_colors.dart';
 import 'package:finance_ui/core/widgets/spacing_widgets.dart';
 import 'package:finance_ui/features/home_page/widgets/custom_cade_item.dart';
@@ -67,7 +68,9 @@ class _CustomCaroulesSliderState extends State<CustomCaroulesSlider> {
           position: currentPage,
           decorator: DotsDecorator(
             activeColor: AppColors.primaryColor,
-            color: Color(0xffE3E9ED),
+            color: context.isDark
+                ? AppColors.secondaryColor.withValues(alpha: 0.4)
+                : const Color(0xffE3E9ED),
           ),
         ),
       ],
